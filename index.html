@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Simon Pulse</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">ROUND</span><span id="roundVal">1</span></div>
+        <div class="pill"><span class="lbl">STATUS</span><span id="statVal">WATCH</span></div>
+      </div>
+      <div class="hud-right">
+        <div class="pill"><span class="lbl">BEST</span><span id="bestVal">0</span></div>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <h1 id="ovTitle">SIMON PULSE</h1>
+        <p id="ovSub">Watch the neon synth arcs light up, listen to the harmonic sequence, and repeat the pattern cleanly as it accelerates every round!</p>
+        <div class="controls-hint">Click / Tap the 4 neon arcs OR use Keys 1-4 / Arrow Keys</div>
+        <div class="btn-row">
+          <button id="playBtn" class="btn primary" type="button">START SEQUENCE</button>
+          <button id="adBtn" class="btn gold hidden" type="button">REPLAY ROUND (AD)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
